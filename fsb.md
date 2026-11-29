@@ -55,8 +55,27 @@ keyword: ["fpt", "thaycacac, fpt university", "hoapn", "Phạm Ngọc Hòa"]
 
 - [AI trong sản xuất DevOps, DataOps, MLOps](https://drive.google.com/drive/folders/1lCNv23aaTjUk3y211Eza8S7azzvMJqAI?usp=sharing)
 
+### NLP501
+
+- [Xử lý ngôn ngữ tự nhiên](https://drive.google.com/drive/folders/1cZsT0kSPP0TdmXjS2K2SQ1YcRlH4sG3y?usp=sharing)
 
 ## [Semester 4](#)
+
+### DAM501
+
+- [Khai phá dữ liệu](https://drive.google.com/drive/folders/1A2spojZ2q8L3kfKTkcpmK7NByWZgiVaL?usp=sharing)
+
+### BDA501
+
+- [Dữ liệu lớn](https://drive.google.com/drive/folders/1FUKQfe7WoAQcHOqdRrA0eu1xgxQVgDzU?usp=sharing)
+
+### GRI501
+
+- [Thực tập tốt nghiệp](https://drive.google.com/drive/folders/1yfJLHYPtBz7LWYdGZRYCIzk7MwXV7Oxa?usp=sharing)
+
+### GRA591
+
+- [Đồ án tốt nghiệp](https://drive.google.com/drive/folders/117kVJBAT6o8lzYslJ3nH6b0tn2gdEmu8?usp=sharing)
 
 ### Seminar
 
