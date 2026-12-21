@@ -22,7 +22,7 @@ keyword: ["fpt", "thaycacac, fpt university", "hoapn", "Phạm Ngọc Hòa"]
  title="GitHub"
 ></iframe>
 
-<h4 id="new-version-httpskungfutecheduvnfpt">New Version: <a href="https://kungfutech.io.vn/khoa-hoc/se" target="_blank">https://kungfutech.io.vn/khoa-hoc/se</a></h4>
+<h4 id="new-version-httpskungfutecheduvnfpt">New Version: <a href="https://kungfutech.io.vn/bai-viet/se/tong-hop-tai-lieu-ky-thuat-phan-mem-fpt" target="_blank">https://kungfutech.io.vn/bai-viet/se/tong-hop-tai-lieu-ky-thuat-phan-mem-fpt</a></h4>
 <h4 id="youtube-httpswwwyoutubecomctechmely">MSE AI: <a href="/fsb" target="_blank">https://thaycacac.github.io/fsb</a></h4>
 
 ### [Semester 1](#)
